@@ -1,0 +1,12 @@
+{
+  "builder.serverUrl": "http://localhost:5173/",
+  "builder.command": "npm run dev",
+  "builder.runDevServer": false,
+  "builder.autoDetectDevServer": true,
+  "builder.launchType": "editor",
+  "css.customData": [],
+  "css.lint.unknownAtRules": "ignore",
+  "files.associations": {
+    "*.css": "tailwindcss"
+  }
+}
